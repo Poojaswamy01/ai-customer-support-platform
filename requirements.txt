@@ -1,0 +1,13 @@
+streamlit
+pandas
+sqlalchemy
+pymysql
+cryptography
+python-dotenv
+vaderSentiment
+plotly
+fastapi
+uvicorn
+pydantic
+pytest
+openai
